@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Easy Biodata Maker - Create a beautiful marriage biodata in Marathi, Hindi or English and save it as PDF for free.">
+<title>Easy Biodata Maker | Marriage Biodata</title>
+<style>
+:root{--ink:#1f2937;--muted:#64748b;--brand:#7c3aed;--brand2:#5b21b6;--soft:#f5f3ff;--line:#e2e8f0;--bg:#f8fafc}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:linear-gradient(120deg,#4c1d95,#7c3aed);color:#fff;padding:22px 5vw 28px}
+.top{max-width:1150px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:850;font-size:1.35rem;letter-spacing:-.4px}.tag{font-size:.92rem;opacity:.9}
+.lang{border:1px solid #ffffff80;background:#ffffff18;color:#fff;border-radius:10px;padding:9px 12px;font:inherit}
+.hero{max-width:1150px;margin:24px auto 0}.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);margin:0 0 8px}.hero p{margin:0;color:#ede9fe}
+main{max-width:1150px;margin:26px auto;padding:0 16px}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:20px;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 25px #0f172a08}
+h2{font-size:1.2rem;margin:0 0 16px}.section{border-top:1px solid var(--line);padding-top:17px;margin-top:17px}.section h3{font-size:1rem;margin:0 0 12px;color:#5b21b6}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}label{font-size:.88rem;font-weight:650;color:#334155}
+input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:9px;padding:10px 11px;font:inherit;background:white;color:var(--ink);min-width:0}
+textarea{min-height:76px;resize:vertical}input:focus,select:focus,textarea:focus{outline:2px solid #c4b5fd;border-color:var(--brand)}
+.hint{font-size:.78rem;color:var(--muted)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+button{border:0;border-radius:10px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer}
+.primary{background:var(--brand);color:white}.primary:hover{background:var(--brand2)}.secondary{background:var(--soft);color:var(--brand2)}.plain{background:#f1f5f9;color:#334155}
+.preview-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.preview-head h2{margin:0}
+.paper{background:white;border:1px solid #dbe2ea;min-height:520px;padding:24px 22px;box-shadow:0 8px 24px #0f172a0c;overflow:hidden}
+.bio-top{text-align:center;border-bottom:2px solid #7c3aed;padding-bottom:14px;margin-bottom:15px}.bio-top h2{font-size:1.55rem;margin:0;color:#4c1d95}.bio-top p{margin:4px 0 0;color:#64748b;font-size:.85rem}
+.photo{width:92px;height:108px;border:1px dashed #a78bfa;border-radius:8px;object-fit:cover;display:block;margin:0 auto 8px;background:#f5f3ff}
+.bio-name{font-size:1.35rem;font-weight:800;color:#312e81;margin:5px 0}
+.bio-sec{margin:14px 0}.bio-sec h3{font-size:.95rem;color:#6d28d9;border-bottom:1px solid #ddd6fe;padding-bottom:4px;margin:0 0 7px}.bio-table{display:grid;grid-template-columns: minmax(100px,.8fr) 1.2fr;gap:5px 10px;font-size:.84rem}.bio-table b{font-weight:650;color:#475569}.bio-table span{overflow-wrap:anywhere}
+.empty{color:#94a3b8;font-size:.9rem;text-align:center;padding:70px 8px}
+.plans{margin-top:22px}.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.plan{border:1px solid var(--line);border-radius:14px;padding:16px;background:white}.plan h3{margin:0 0 5px}.price{font-size:1.7rem;font-weight:850;color:#5b21b6}.plan p{font-size:.85rem;color:var(--muted);margin:7px 0}.plan .secondary{width:100%;margin-top:8px}
+footer{text-align:center;color:var(--muted);font-size:.82rem;padding:25px 15px}
+.notice{background:#fffbeb;border:1px solid #fde68a;color:#854d0e;border-radius:10px;padding:11px 13px;font-size:.83rem;margin-top:15px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.preview-panel{order:2}.plan-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{padding:15px}.paper{padding:18px 14px}.bio-table{grid-template-columns:1fr;gap:1px}.bio-table b{margin-top:5px}}
+@media print{body{background:white}.no-print,header,main>.form-panel,.plans,footer{display:none!important}main{margin:0;padding:0;max-width:none}.layout{display:block}.preview-panel{border:0;padding:0;box-shadow:none}.preview-head{display:none}.paper{border:0;box-shadow:none;min-height:0;padding:8mm 10mm}.bio-sec{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div><div class="logo">✦ Easy Biodata Maker</div><div class="tag" data-i18n="tag">तुमचा सुंदर विवाह बायोडाटा, काही मिनिटांत</div></div>
+ <select class="lang" id="language" aria-label="Language"><option value="mr">मराठी</option><option value="hi">हिंदी</option><option value="en">English</option></select></div>
+ <div class="hero"><h1 data-i18n="hero">तुमचा विवाह बायोडाटा तयार करा</h1><p data-i18n="sub">माहिती भरा • Preview पाहा • PDF म्हणून सेव्ह करा</p></div>
+</header>
+<main>
+<div class="layout">
+<section class="panel form-panel">
+<h2 data-i18n="details">तुमची माहिती</h2>
+<form id="bioForm">
+<div class="grid">
+<div class="field"><label data-i18n="fullName">पूर्ण नाव *</label><input id="name" required placeholder="उदा. राहुल देशमुख"></div>
+<div class="field"><label data-i18n="gender">लिंग</label><select id="gender"><option value="">निवडा</option><option>पुरुष</option><option>महिला</option><option>इतर</option></select></div>
+<div class="field"><label data-i18n="dob">जन्मतारीख</label><input id="dob" type="date"></div>
+<div class="field"><label data-i18n="height">उंची</label><input id="height" placeholder="उदा. 5 फूट 7 इंच"></div>
+<div class="field"><label data-i18n="religion">धर्म</label><input id="religion"></div>
+<div class="field"><label data-i18n="caste">जात / समाज (ऐच्छिक)</label><input id="caste"></div>
+<div class="field"><label data-i18n="location">सध्याचे शहर</label><input id="location" placeholder="शहर, राज्य"></div>
+<div class="field"><label data-i18n="motherTongue">मातृभाषा</label><input id="motherTongue"></div>
+<div class="field full"><label data-i18n="photo">फोटो (ऐच्छिक)</label><input id="photo" type="file" accept="image/*"><span class="hint" data-i18n="photoHint">फोटो तुमच्या ब्राउजरमध्येच वापरला जाईल.</span></div>
+</div>
+<div class="section"><h3 data-i18n="educationCareer">शिक्षण आणि करिअर</h3><div class="grid">
+<div class="field"><label data-i18n="education">शिक्षण</label><input id="education"></div>
+<div class="field"><label data-i18n="occupation">व्यवसाय / नोकरी</label><input id="occupation"></div>
+<div class="field"><label data-i18n="income">वार्षिक उत्पन्न</label><input id="income"></div>
+<div class="field"><label data-i18n="workLocation">कामाचे ठिकाण</label><input id="workLocation"></div>
+</div></div>
+<div class="section"><h3 data-i18n="family">कौटुंबिक माहिती</h3><div class="grid">
+<div class="field"><label data-i18n="father">वडिलांचे नाव / व्यवसाय</label><input id="father"></div>
+<div class="field"><label data-i18n="mother">आईचे नाव / व्यवसाय</label><input id="mother"></div>
+<div class="field"><label data-i18n="siblings">भाऊ / बहीण</label><input id="siblings"></div>
+<div class="field"><label data-i18n="familyType">कुटुंबाचा प्रकार</label><select id="familyType"><option value="">निवडा</option><option>संयुक्त</option><option>विभक्त</option></select></div>
+<div class="field full"><label data-i18n="familyDetails">कुटुंबाबद्दल अधिक माहिती</label><textarea id="familyDetails"></textarea></div>
+</div></div>
+<div class="section"><h3 data-i18n="contact">संपर्क आणि अपेक्षा</h3><div class="grid">
+<div class="field"><label data-i18n="mobile">मोबाईल नंबर</label><input id="mobile" inputmode="tel"></div>
+<div class="field"><label data-i18n="email">ई-मेल</label><input id="email" type="email"></div>
+<div class="field full"><label data-i18n="address">पत्ता</label><textarea id="address"></textarea></div>
+<div class="field full"><label data-i18n="expectations">जोडीदाराबद्दल अपेक्षा</label><textarea id="expectations"></textarea></div>
+</div></div>
+<div class="actions no-print"><button class="primary" type="button" id="previewBtn" data-i18n="update">Preview अपडेट करा</button><button class="plain" type="reset" data-i18n="clear">फॉर्म रिकामा करा</button></div>
+</form>
+<div class="notice" data-i18n="privacy">गोपनीयता: या पहिल्या आवृत्तीत तुमची माहिती सर्व्हरवर पाठवली किंवा साठवली जात नाही. PDF तुमच्या डिव्हाइसवर तयार करा.</div>
+</section>
+<section class="panel preview-panel">
+<div class="preview-head"><h2 data-i18n="preview">बायोडाटा Preview</h2><button class="primary no-print" id="pdfBtn" data-i18n="download">PDF डाउनलोड</button></div>
+<div class="paper" id="paper">
+<div class="bio-top"><img id="pPhoto" class="photo" style="display:none" alt="Profile photo"><h2>विवाह परिचय</h2><div class="bio-name" id="pName">तुमचे नाव येथे दिसेल</div><p>Marriage Biodata</p></div>
+<div id="previewContent" class="empty">फॉर्ममध्ये माहिती भरा आणि “Preview अपडेट करा” निवडा.</div>
+</div>
+<div class="hint no-print" style="margin-top:10px" data-i18n="pdfHint">PDF डाउनलोड निवडल्यानंतर Print विंडोमध्ये “Save as PDF” निवडा.</div>
+</section>
+</div>
+<section class="plans">
+<h2 data-i18n="plansTitle">तुमच्यासाठी प्लॅन्स</h2>
+<div class="plan-grid">
+<div class="plan"><h3>Free</h3><div class="price">₹0</div><p data-i18n="freeDesc">बेसिक विवाह बायोडाटा आणि PDF सेव्ह.</p><button class="secondary" type="button" onclick="alert('Free plan is active. Fill the form and download your PDF.')">सुरू करा</button></div>
+<div class="plan"><h3>Standard</h3><div class="price">₹19</div><p data-i18n="standardDesc">अधिक डिझाइन आणि प्रीमियम टेम्पलेट्स.</p><button class="secondary" type="button" onclick="alert('Premium payment is not connected in this first demo version.')">लवकरच उपलब्ध</button></div>
+<div class="plan"><h3>Pro</h3><div class="price">₹39</div><p data-i18n="proDesc">अधिक टेम्पलेट्स आणि अतिरिक्त कस्टमायझेशन.</p><button class="secondary" type="button" onclick="alert('Premium payment is not connected in this first demo version.')">लवकरच उपलब्ध</button></div>
+</div>
+<div class="notice">Premium पेमेंट सध्या जोडलेले नाही. प्रत्यक्ष पैसे स्वीकारण्यापूर्वी Payment Gateway, सुरक्षित ऑर्डर पडताळणी आणि Premium PDF unlock प्रक्रिया जोडावी लागेल.</div>
+</section>
+</main>
+<footer>© <span id="year"></span> Easy Biodata Maker · Made for simple, private biodata creation</footer>
+<script>
+const translations={
+mr:{tag:"तुमचा सुंदर विवाह बायोडाटा, काही मिनिटांत",hero:"तुमचा विवाह बायोडाटा तयार करा",sub:"माहिती भरा • Preview पाहा • PDF म्हणून सेव्ह करा",details:"तुमची माहिती",fullName:"पूर्ण नाव *",gender:"लिंग",dob:"जन्मतारीख",height:"उंची",religion:"धर्म",caste:"जात / समाज (ऐच्छिक)",location:"सध्याचे शहर",motherTongue:"मातृभाषा",photo:"फोटो (ऐच्छिक)",photoHint:"फोटो तुमच्या ब्राउजरमध्येच वापरला जाईल.",educationCareer:"शिक्षण आणि करिअर",education:"शिक्षण",occupation:"व्यवसाय / नोकरी",income:"वार्षिक उत्पन्न",workLocation:"कामाचे ठिकाण",family:"कौटुंबिक माहिती",father:"वडिलांचे नाव / व्यवसाय",mother:"आईचे नाव / व्यवसाय",siblings:"भाऊ / बहीण",familyType:"कुटुंबाचा प्रकार",familyDetails:"कुटुंबाबद्दल अधिक माहिती",contact:"संपर्क आणि अपेक्षा",mobile:"मोबाईल नंबर",email:"ई-मेल",address:"पत्ता",expectations:"जोडीदाराबद्दल अपेक्षा",update:"Preview अपडेट करा",clear:"फॉर्म रिकामा करा",privacy:"गोपनीयता: या पहिल्या आवृत्तीत तुमची माहिती सर्व्हरवर पाठवली किंवा साठवली जात नाही. PDF तुमच्या डिव्हाइसवर तयार करा.",preview:"बायोडाटा Preview",download:"PDF डाउनलोड",pdfHint:"PDF डाउनलोड निवडल्यानंतर Print विंडोमध्ये “Save as PDF” निवडा.",plansTitle:"तुमच्यासाठी प्लॅन्स",freeDesc:"बेसिक विवाह बायोडाटा आणि PDF सेव्ह.",standardDesc:"अधिक डिझाइन आणि प्रीमियम टेम्पलेट्स.",proDesc:"अधिक टेम्पलेट्स आणि अतिरिक्त कस्टमायझेशन.",title:"विवाह परिचय",personal:"वैयक्तिक माहिती",career:"शिक्षण आणि करिअर",familyS:"कौटुंबिक माहिती",contactS:"संपर्क",expect:"जोडीदाराबद्दल अपेक्षा",name:"नाव",genderL:"लिंग",dobL:"जन्मतारीख",heightL:"उंची",religionL:"धर्म",casteL:"जात / समाज",locationL:"शहर",motherTongueL:"मातृभाषा",educationL:"शिक्षण",occupationL:"व्यवसाय / नोकरी",incomeL:"उत्पन्न",workLocationL:"कामाचे ठिकाण",fatherL:"वडील",motherL:"आई",siblingsL:"भावंडे",familyTypeL:"कुटुंबाचा प्रकार",familyDetailsL:"कुटुंबाची माहिती",mobileL:"मोबाईल",emailL:"ई-मेल",addressL:"पत्ता"},
+hi:{tag:"आपका सुंदर विवाह बायोडाटा, कुछ ही मिनटों में",hero:"अपना विवाह बायोडाटा बनाएं",sub:"जानकारी भरें • Preview देखें • PDF सेव करें",details:"आपकी जानकारी",fullName:"पूरा नाम *",gender:"लिंग",dob:"जन्म तारीख",height:"कद",religion:"धर्म",caste:"जाति / समुदाय (वैकल्पिक)",location:"वर्तमान शहर",motherTongue:"मातृभाषा",photo:"फोटो (वैकल्पिक)",photoHint:"फोटो केवल आपके ब्राउज़र में उपयोग होगा।",educationCareer:"शिक्षा और करियर",education:"शिक्षा",occupation:"व्यवसाय / नौकरी",income:"वार्षिक आय",workLocation:"कार्यस्थल",family:"पारिवारिक जानकारी",father:"पिता का नाम / व्यवसाय",mother:"माता का नाम / व्यवसाय",siblings:"भाई / बहन",familyType:"परिवार का प्रकार",familyDetails:"परिवार के बारे में अधिक जानकारी",contact:"संपर्क और अपेक्षाएं",mobile:"मोबाइल नंबर",email:"ई-मेल",address:"पता",expectations:"जीवनसाथी से अपेक्षाएं",update:"Preview अपडेट करें",clear:"फॉर्म साफ करें",privacy:"गोपनीयता: इस पहले संस्करण में आपकी जानकारी सर्वर पर नहीं भेजी या सेव नहीं की जाती। PDF अपने डिवाइस पर बनाएं।",preview:"बायोडाटा Preview",download:"PDF डाउनलोड",pdfHint:"PDF डाउनलोड चुनने के बाद Print विंडो में “Save as PDF” चुनें।",plansTitle:"आपके लिए प्लान",freeDesc:"बेसिक विवाह बायोडाटा और PDF सेव।",standardDesc:"अधिक डिजाइन और प्रीमियम टेम्पलेट।",proDesc:"अधिक टेम्पलेट और अतिरिक्त कस्टमाइजेशन।",title:"विवाह परिचय",personal:"व्यक्तिगत जानकारी",career:"शिक्षा और करियर",familyS:"पारिवारिक जानकारी",contactS:"संपर्क",expect:"जीवनसाथी से अपेक्षाएं",name:"नाम",genderL:"लिंग",dobL:"जन्म तारीख",heightL:"कद",religionL:"धर्म",casteL:"जाति / समुदाय",locationL:"शहर",motherTongueL:"मातृभाषा",educationL:"शिक्षा",occupationL:"व्यवसाय / नौकरी",incomeL:"आय",workLocationL:"कार्यस्थल",fatherL:"पिता",motherL:"माता",siblingsL:"भाई-बहन",familyTypeL:"परिवार का प्रकार",familyDetailsL:"परिवार की जानकारी",mobileL:"मोबाइल",emailL:"ई-मेल",addressL:"पता"},
+en:{tag:"A beautiful marriage biodata in just a few minutes",hero:"Create your marriage biodata",sub:"Fill details • Preview • Save as PDF",details:"Your details",fullName:"Full name *",gender:"Gender",dob:"Date of birth",height:"Height",religion:"Religion",caste:"Caste / Community (optional)",location:"Current city",motherTongue:"Mother tongue",photo:"Photo (optional)",photoHint:"Your photo is used only in your browser.",educationCareer:"Education & Career",education:"Education",occupation:"Occupation / Job",income:"Annual income",workLocation:"Work location",family:"Family details",father:"Father's name / occupation",mother:"Mother's name / occupation",siblings:"Brothers / Sisters",familyType:"Family type",familyDetails:"More about family",contact:"Contact & preferences",mobile:"Mobile number",email:"Email",address:"Address",expectations:"Partner preferences",update:"Update preview",clear:"Clear form",privacy:"Privacy: In this first version, your information is not sent to or stored on a server. Create the PDF on your device.",preview:"Biodata preview",download:"Download PDF",pdfHint:"After selecting Download PDF, choose “Save as PDF” in the print window.",plansTitle:"Plans for you",freeDesc:"Basic marriage biodata and PDF save.",standardDesc:"More designs and premium templates.",proDesc:"More templates and extra customization.",title:"Marriage Biodata",personal:"Personal Details",career:"Education & Career",familyS:"Family Details",contactS:"Contact",expect:"Partner Preferences",name:"Name",genderL:"Gender",dobL:"Date of birth",heightL:"Height",religionL:"Religion",casteL:"Caste / Community",locationL:"City",motherTongueL:"Mother tongue",educationL:"Education",occupationL:"Occupation / Job",incomeL:"Income",workLocationL:"Work location",fatherL:"Father",motherL:"Mother",siblingsL:"Siblings",familyTypeL:"Family type",familyDetailsL:"Family details",mobileL:"Mobile",emailL:"Email",addressL:"Address"}
+};
+let lang="mr",photoData="";
+const $=id=>document.getElementById(id);
+function t(k){return (translations[lang]&&translations[lang][k])||translations.mr[k]||k}
+function applyLang(){lang=$("language").value;document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(el=>{let k=el.dataset.i18n;if(translations[lang][k])el.textContent=translations[lang][k]});$("pName").textContent= $("name").value || (lang==="en"?"Your name will appear here":lang==="hi"?"आपका नाम यहां दिखेगा":"तुमचे नाव येथे दिसेल");$("paper").querySelector(".bio-top h2").textContent=t("title");updatePreview()}
+const fields=[["name","name"],["gender","genderL"],["dob","dobL"],["height","heightL"],["religion","religionL"],["caste","casteL"],["location","locationL"],["motherTongue","motherTongueL"],["education","educationL"],["occupation","occupationL"],["income","incomeL"],["workLocation","workLocationL"],["father","fatherL"],["mother","motherL"],["siblings","siblingsL"],["familyType","familyTypeL"],["familyDetails","familyDetailsL"],["mobile","mobileL"],["email","emailL"],["address","addressL"]];
+function val(id){return $(id).value.trim()}
+function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function updatePreview(){
+ $("pName").textContent=val("name")||(lang==="en"?"Your name will appear here":lang==="hi"?"आपका नाम यहां दिखेगा":"तुमचे नाव येथे दिसेल");
+ const groups=[{title:"personal",ids:["name","gender","dob","height","religion","caste","location","motherTongue"]},{title:"career",ids:["education","occupation","income","workLocation"]},{title:"familyS",ids:["father","mother","siblings","familyType","familyDetails"]},{title:"contactS",ids:["mobile","email","address"]}];
+ let out="";
+ groups.forEach(g=>{let rows=g.ids.map(id=>({id,v:val(id)})).filter(x=>x.v);if(rows.length){out+=`<section class="bio-sec"><h3>${esc(t(g.title))}</h3><div class="bio-table">${rows.map(x=>`<b>${esc(t(fields.find(f=>f[0]===x.id)[1]))}</b><span>${esc(x.v).replace(/\n/g,"<br>")}</span>`).join("")}</div></section>`}});
+ if(val("expectations"))out+=`<section class="bio-sec"><h3>${esc(t("expect"))}</h3><div style="font-size:.88rem">${esc(val("expectations")).replace(/\n/g,"<br>")}</div></section>`;
+ $("previewContent").className=out?"":"empty";$("previewContent").innerHTML=out|| (lang==="en"?"Fill in the form and select Update preview.":lang==="hi"?"फॉर्म भरें और Preview अपडेट करें चुनें।":"फॉर्ममध्ये माहिती भरा आणि Preview अपडेट करा निवडा.");
+ $("paper").querySelector(".bio-top h2").textContent=t("title");
+}
+$("previewBtn").addEventListener("click",updatePreview);
+$("bioForm").addEventListener("input",e=>{if(e.target.id!=="photo")updatePreview()});
+$("bioForm").addEventListener("reset",()=>{setTimeout(()=>{photoData="";$("pPhoto").style.display="none";updatePreview()},0)});
+$("photo").addEventListener("change",e=>{const f=e.target.files[0];if(!f)return;if(f.size>5*1024*1024){alert("Please choose an image under 5 MB.");e.target.value="";return}const r=new FileReader();r.onload=()=>{photoData=r.result;$("pPhoto").src=photoData;$("pPhoto").style.display="block"};r.readAsDataURL(f)});
+$("pdfBtn").addEventListener("click",()=>{if(!$("name").value.trim()){alert(lang==="en"?"Please enter your name first.":lang==="hi"?"कृपया पहले अपना नाम भरें।":"कृपया आधी तुमचे नाव भरा.");$("name").focus();return}updatePreview();window.print()});
+$("language").addEventListener("change",applyLang);
+$("year").textContent=new Date().getFullYear();
+updatePreview();
+</script>
+</body>
+</html>
